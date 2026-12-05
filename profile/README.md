@@ -3,7 +3,7 @@
   <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/banner-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Automaton. Space and time." src="assets/banner-light.png" width="100%">
+  <img alt="Automaton. Applied intelligence." src="assets/banner-light.png" width="100%">
 </picture>
 
 <br>
