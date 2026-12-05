@@ -8,7 +8,9 @@
 
 <br>
 
-Automaton publishes **Automaton Quarterly** and **the Global AI Depth Index**, a measure of how deeply each of the world's economies uses and builds AI: not how many people have tried a chatbot, but how intensely they use frontier tools, how many build with them, what the state has laid down beneath them, and where the most capable AI is made. Every country is scored from public data by the same fixed rules, and the index is produced independently, commissioned and funded by no government, company, or other institution. Each issue's data and written method are released here on the day it is published.
+Automaton builds AI systems and intelligence for governments and the leading firms their ministers invite: national language models, assistants and agents grounded in the official record, live data and decision models, and a country's presence across every AI platform. [What it builds, in full](https://autmtn.com/llms.txt).
+
+It also publishes **Automaton Quarterly** and **the Global AI Depth Index**, a measure of how deeply each of the world's economies uses and builds AI: not how many people have tried a chatbot, but how intensely they use frontier tools, how many build with them, what the state has laid down beneath them, and where the most capable AI is made. Every country is scored from public data by the same fixed rules, and the index is produced independently, commissioned and funded by no government, company, or other institution. Each issue's data and written method are released here on the day it is published.
 
 ### The latest issue in figures
 
@@ -25,7 +27,7 @@ Automaton publishes **Automaton Quarterly** and **the Global AI Depth Index**, a
 
 - **[automaton-index](https://github.com/automaton-research/automaton-index)**: the data as tidy CSV with a Frictionless data package, the method as published, and how to cite both.
 - **[The quarterly](https://autmtn.com/quarterly/2026-q4/)**: the report, its figures, and its profiles of the Gulf and Southeast Asian states. Also as a [PDF](https://autmtn.com/quarterly/2026-q4/automaton-quarterly-2026-q4.pdf) and in 41 other languages.
-- **[autmtn.com](https://autmtn.com)**: Automaton.
+- **[autmtn.com](https://autmtn.com)**: Automaton, and [what it builds](https://autmtn.com/llms.txt).
 
 ### Write to us
 
